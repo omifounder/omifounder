@@ -4,21 +4,6 @@
 [🔬 Areas of Expertise](#-areas-of-expertise)  •  [🧠 Research Focus](#-research-focus)  •  [📚 Publications](#-selected-publications)  •  [💡 Patents](#-patents)  •  [📝 Courses and Theory ](#-LLM-RL-NLP-Courses-Theory-Notes)
 
 ---
-# 🔬 Recent Hackathon - OpenAI, Mistral
-<table>
-  <tr>
-    <td width="500"><b>Mistral Agent Mind [ Mistral ] </b><br>
-      <ul style="margin: 0; padding-left: 20px; list-style-type: disc;">
-        <li>Security Agent<a href="https://github.com/omifounder/mistral_mind_agent">↗</a></li>     
-    </td>
-    <td width="500"><b>Pet Art Fun - Multiagent Framework [ OpenAI ] </b><br>
-      <ul style="margin: 0; padding-left: 20px; list-style-type: disc;">
-        <li>Multiagent Framework<a href="https://github.com/omifounder/Pet-Art-Fun-Multiagent-Framework">↗</a></li>     
-    </td>
-  </tr>
-</table>
-
----
 
 # 🔬 Areas of Expertise
   
@@ -376,6 +361,21 @@
     <td width="500"><b>PPO-GRPO Theory (Part-1)</b><br>
       <ul style="margin: 0; padding-left: 20px; list-style-type: disc;">
         <li>Theory Review <a href="https://github.com/omifounder/Buddy-Gemma-On-Device-Emotional-Intelligence/blob/main/0_BuddyPPO_GRPO_post_training_value_model_study_pack_7Aug_1.md">↗</a></li>
+    </td>
+  </tr>
+</table>
+
+---
+# 🔬 Recent Hackathon - OpenAI, Mistral
+<table>
+  <tr>
+    <td width="500"><b>Mistral Agent Mind [ Mistral ] </b><br>
+      <ul style="margin: 0; padding-left: 20px; list-style-type: disc;">
+        <li>Security Agent<a href="https://github.com/omifounder/mistral_mind_agent">↗</a></li>     
+    </td>
+    <td width="500"><b>Pet Art Fun - Multiagent Framework [ OpenAI ] </b><br>
+      <ul style="margin: 0; padding-left: 20px; list-style-type: disc;">
+        <li>Multiagent Framework<a href="https://github.com/omifounder/Pet-Art-Fun-Multiagent-Framework">↗</a></li>     
     </td>
   </tr>
 </table>
