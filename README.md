@@ -9,7 +9,7 @@
   <tr>
     <td width="500"><b>Technical AI Safety</b><br>
       <ul style="margin: 0; padding-left: 20px; list-style-type: disc;">
-        <li>PPO, DPO, ORPO, GRPO - Notes <a href="https://github.com/omifounder/SFT-PO-RLHF-RLAIF/blob/main/dpo-orpo-grpo/">↗</a></li>     
+        <li>BlueDot's Course Notes and recent 2026 resources<a href="https://github.com/omifounder/SFT-PO-RLHF-RLAIF/blob/main/dpo-orpo-grpo/">↗</a></li>     
     </td>
     <td width="500"><b>Technical AI Safety - Project</b><br>
       <ul style="margin: 0; padding-left: 20px; list-style-type: disc;">
