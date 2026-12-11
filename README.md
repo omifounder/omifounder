@@ -3,7 +3,29 @@
 [🔬 Areas of Expertise](#-areas-of-expertise)  •  [🧠 Research Focus](#-research-focus)  •  [📚 Publications](#-selected-publications)  •  [💡 Patents](#-patents)  •  [📝 Courses and Theory ](#-LLM-RL-NLP-Courses-Theory-Notes)
 
 # 🔬 Areas of Expertise
-  
+
+## 🔄 SafeAI
+<table>
+  <tr>
+    <td width="500"><b>Technical AI Safety</b><br>
+      <ul style="margin: 0; padding-left: 20px; list-style-type: disc;">
+        <li>PPO, DPO, ORPO, GRPO - Notes <a href="https://github.com/omifounder/SFT-PO-RLHF-RLAIF/blob/main/dpo-orpo-grpo/">↗</a></li>     
+    </td>
+    <td width="500"><b>Technical AI Safety - Project</b><br>
+      <ul style="margin: 0; padding-left: 20px; list-style-type: disc;">
+        <li>KDD 2022 <a href="https://github.com/omifounder/publications/blob/main/docs/KDD2022_DeepRL_for_Conversational_AI-%20Handson_Tutorial_v2.pdf">↗</a></li>
+    </td>
+  </tr>
+  <tr>
+    <td width="500"></td>
+    <td width="500"><b>RL Couse Notes (2021)</b><br>
+      <ul style="margin: 0; padding-left: 20px; list-style-type: disc;">
+        <li>Prof. Balaraman Ravindran, IIT <a href="https://github.com/omifounder/RL-Course-Notes">↗</a></li>
+    </td>
+  </tr>
+</table>
+
+---
 ## 😊 On Device - Emotional Intelligence (LLMs and SLMs)
 <table>
   <tr>
