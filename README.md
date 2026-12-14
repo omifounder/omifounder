@@ -393,3 +393,18 @@
 </table>
 
 ---
+
+## 🔒 Private Repositories
+
+<table>
+  <tr>
+    <td width="500">
+      <a href="https://github.com/omifounder/Technical_AISafety_Om">
+        Technical AI Safety — Om
+      </a>
+    </td>
+    <td width="500"></td>
+  </tr>
+</table>
+
+---
