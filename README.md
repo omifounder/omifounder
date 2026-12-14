@@ -403,10 +403,11 @@
       <a href="https://github.com/omifounder/Technical_AISafety_Om">↗</a>
     </td>
     <td width="500">
-      <b>Technical AI Safety — Project</b>
-      <a href="https://github.com/swarmscan-org/swarmscan-ai">↗</a>
+      <b>Technical AI Safety — Projects</b>
+      <a href="https://github.com/omifounder/Technical_AISafety_Om/tree/main/projects">↗</a>
     </td>
   </tr>
 </table>
+
 
 ---
