@@ -403,8 +403,18 @@
       <a href="https://github.com/omifounder/Technical_AISafety_Om">↗</a>
     </td>
     <td width="500">
+      <b>Biosecurity</b>
+      <a href="https://github.com/omifounder/Biosecurity">↗</a>
+    </td>
+  </tr>
+    <tr>
+    <td width="500">
       <b>Technical AI Safety — Projects</b>
       <a href="https://github.com/omifounder/Technical_AISafety_Om/tree/main/projects">↗</a>
+    </td>
+    <td width="500">
+      <b>Technical AI Safety — Projects</b>
+      <a href="https://github.com/omifounder/Biosecurity - Project">↗</a>
     </td>
   </tr>
 </table>
