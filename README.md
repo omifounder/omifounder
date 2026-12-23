@@ -17,20 +17,6 @@
 | 🛰️ **SwarmScan** | Open-source research: do monitors catch misbehaviour in multi-agent systems? (Inspect, ControlArena) | [GitHub ↗](https://github.com/swarmscan-org/swarmscan-ai) · [PyPI ↗](https://pypi.org/project/swarmscan-ai) |
 | 📝 **Technical AI Safety Study Guide** | Study notes from BlueDot Impact's Technical AI Safety course | [Notes ↗](https://github.com/omifounder/BlueDot-Technical-AI-Safety-Notes) |
 
-## 🛡️ AI Safety Research Lab — [aisafetyresearchlab.com](https://aisafetyresearchlab.com)
-
-*Science · Engineering · Evidence · Trustworthy AI* — a research and learning initiative built on the Concept2Code methodology.
-
-| Section | What it covers | Link |
-|---|---|---|
-| 📘 **Book — AI Safety: Science and Engineering** | Free graduate-level book: 6 parts, 23 chapters. **Part I (Ch. 1–3) available now, with runnable code** | [Read ↗](https://github.com/omifounder/AI-Safety-Science-and-Engineering-Book) |
-| 🧪 **Case Study 01** | AI agents: evaluation integrity, independent verification and verified repair | [Repo ↗](https://github.com/omifounder/01-AI-Agents-Evaluation-Integrity-and-Verified-Repair) |
-| 🤖 **Case Study 02** | Embodied AI: vision–language–action evaluation and verified oversight | [Repo ↗](https://github.com/omifounder/02-Embodied-AI-VLA-Evaluation-and-Verified-Oversight) |
-| 🧠 **Case Study 03** | Reasoning models: faithfulness, monitorability and oversight | [Repo ↗](https://github.com/omifounder/03-Reasoning-Models-Safety-and-Monitorability) |
-| 🔬 **Case Study 04** | Causal measurement and mechanistic analysis of the IOI circuit | [Repo ↗](https://github.com/omifounder/04-Causal-Measurement-IOI-Circuit) |
-| 🛰️ **SwarmScan** | Open-source research: do monitors catch misbehaviour in multi-agent systems? (Inspect, ControlArena) | [GitHub ↗](https://github.com/swarmscan-org/swarmscan-ai) · [PyPI ↗](https://pypi.org/project/swarmscan-ai) |
-| 📝 **Technical AI Safety Study Guide** | Study notes from BlueDot Impact's Technical AI Safety course | [Notes ↗](https://github.com/omifounder/BlueDot-Technical-AI-Safety-Notes) |
-
 ---
 ## 😊 On Device - Emotional Intelligence (LLMs and SLMs)
 <table>
