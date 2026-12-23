@@ -14,6 +14,7 @@
 | 🤖 **Case Study 02** | Embodied AI: vision–language–action evaluation and verified oversight | [Repo ↗](https://github.com/omifounder/02-Embodied-AI-VLA-Evaluation-and-Verified-Oversight) |
 | 🧠 **Case Study 03** | Reasoning models: faithfulness, monitorability and oversight | [Repo ↗](https://github.com/omifounder/03-Reasoning-Models-Safety-and-Monitorability) |
 | 🔬 **Case Study 04** | Causal measurement and mechanistic analysis of the IOI circuit | [Repo ↗](https://github.com/omifounder/04-Causal-Measurement-IOI-Circuit) |
+| 🔬 **Case Study 05** | Safety of Long-Term Human–AI Interaction | [Repo ↗](https://github.com/omifounder/05-Safety-of-Long-Term-Human-AI-Interaction) |
 | 🛰️ **SwarmScan** | Open-source research: do monitors catch misbehaviour in multi-agent systems? (Inspect, ControlArena) | [GitHub ↗](https://github.com/swarmscan-org/swarmscan-ai) · [PyPI ↗](https://pypi.org/project/swarmscan-ai) |
 | 📝 **Technical AI Safety Study Guide** | Study notes from BlueDot Impact's Technical AI Safety course | [Notes ↗](https://github.com/omifounder/BlueDot-Technical-AI-Safety-Notes) |
 
