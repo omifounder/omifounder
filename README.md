@@ -1,6 +1,6 @@
 # AI-ML Applied Consultancy and Research 
 
-[🔬 Areas of Expertise](#-areas-of-expertise)  •  [🧠 Research Focus](#-research-focus)  •  [📚 Publications](#-selected-publications)  •  [💡 Patents](#-patents)  •  [📝 Courses and Theory ](#-LLM-RL-NLP-Courses-Theory-Notes)
+[🔬 Areas of Expertise](#-areas-of-expertise)  •  [📚 Publications](#-selected-publications)  •  [💡 Patents](#-patents)  •  [📝 Courses and Theory ](#-LLM-RL-NLP-Courses-Theory-Notes)
 
 # 🔬 Areas of Expertise
 ## 🛡️ AI Safety Research Lab — [aisafetyresearchlab.com](https://aisafetyresearchlab.com)
@@ -204,6 +204,7 @@
 
 <br>
 
+<!--
 # 🧠 Research Focus
 ## JEPA - Joint Embedding Predictive Architecture 
 <table>
@@ -218,6 +219,7 @@
     </td>
   </tr>
 </table>
+-->
 
 ## ⚡ EBM approaches for reasoning and decision-making
 <table>
